@@ -1,0 +1,86 @@
+<svg width="273" height="48" viewBox="0 0 1456 256" fill="none" xmlns="http://www.w3.org/2000/svg" version="1.1">
+  <defs>
+    <linearGradient id="geminiGrad" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#4796E3"/>
+      <stop offset="50%" stop-color="#8E75B2"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFFF"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="mlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="ragGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Google Gemini API -->
+  <g transform="translate(0, 0)">
+    <title>Google Gemini API</title>
+    <rect width="256" height="256" fill="#242938" rx="60"/>
+    <path fill="url(#geminiGrad)" d="M128 38C128 87.7056 87.7056 128 38 128C87.7056 128 128 168.294 128 218C128 168.294 168.294 128 218 128C168.294 128 128 87.7056 128 38Z"/>
+  </g>
+
+  <!-- 2. Artificial Intelligence -->
+  <g transform="translate(300, 0)">
+    <title>Artificial Intelligence</title>
+    <rect width="256" height="256" fill="#242938" rx="60"/>
+    <rect x="76" y="76" width="104" height="104" rx="20" stroke="url(#aiGrad)" stroke-width="12" fill="none"/>
+    <line x1="104" y1="48" x2="104" y2="76" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="152" y1="48" x2="152" y2="76" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="104" y1="180" x2="104" y2="208" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="152" y1="180" x2="152" y2="208" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="48" y1="104" x2="76" y2="104" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="48" y1="152" x2="76" y2="152" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="180" y1="104" x2="208" y2="104" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <line x1="180" y1="152" x2="208" y2="152" stroke="url(#aiGrad)" stroke-width="10" stroke-linecap="round"/>
+    <text x="128" y="141" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="42">AI</text>
+  </g>
+
+  <!-- 3. Machine Learning -->
+  <g transform="translate(600, 0)">
+    <title>Machine Learning</title>
+    <rect width="256" height="256" fill="#242938" rx="60"/>
+    <line x1="68" y1="84" x2="128" y2="68" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="68" y1="84" x2="128" y2="128" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="68" y1="172" x2="128" y2="128" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="68" y1="172" x2="128" y2="188" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="128" y1="68" x2="188" y2="128" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="128" y1="128" x2="188" y2="128" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <line x1="128" y1="188" x2="188" y2="128" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="68" cy="84" r="16" fill="url(#mlGrad)"/>
+    <circle cx="68" cy="172" r="16" fill="url(#mlGrad)"/>
+    <circle cx="128" cy="68" r="16" fill="#00FFFF"/>
+    <circle cx="128" cy="128" r="16" fill="#00FFFF"/>
+    <circle cx="128" cy="188" r="16" fill="#00FFFF"/>
+    <circle cx="188" cy="128" r="20" fill="#A855F7"/>
+  </g>
+
+  <!-- 4. Retrieval-Augmented Generation (RAG) -->
+  <g transform="translate(900, 0)">
+    <title>Retrieval-Augmented Generation</title>
+    <rect width="256" height="256" fill="#242938" rx="60"/>
+    <rect x="54" y="54" width="96" height="128" rx="14" stroke="url(#ragGrad)" stroke-width="11" fill="none"/>
+    <line x1="76" y1="88" x2="128" y2="88" stroke="#94A3B8" stroke-width="9" stroke-linecap="round"/>
+    <line x1="76" y1="116" x2="116" y2="116" stroke="#94A3B8" stroke-width="9" stroke-linecap="round"/>
+    <line x1="76" y1="144" x2="108" y2="144" stroke="#94A3B8" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="164" cy="158" r="34" fill="#242938" stroke="#00FFFF" stroke-width="11"/>
+    <line x1="189" y1="183" x2="210" y2="204" stroke="#00FFFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. Cloud Computing -->
+  <g transform="translate(1200, 0)">
+    <title>Cloud Computing</title>
+    <rect width="256" height="256" fill="#242938" rx="60"/>
+    <path d="M84 182H180C201 182 218 165 218 144C218 124.5 203.2 108.5 184.2 106.3C177.8 79.2 153.5 59 124.5 59C90.5 59 63 86.5 63 120.5C63 122.4 63.1 124.3 63.3 126.2C47.7 131 36.5 145.5 36.5 162.5C36.5 173.3 45.2 182 56 182H84Z" fill="url(#cloudGrad)"/>
+  </g>
+</svg>
